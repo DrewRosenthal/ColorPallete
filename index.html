@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" type="jpg" href="QMcecHAq_400x400.jpg">
+        <title>Color Pallete</title>
+        <style>
+            @font-face {
+                font-family: logo;
+                src: url(RocknRollOne-Regular.ttf) format(truetype);
+            } .title {
+                display: block;
+                width: fit-content;
+                margin-left: auto;
+                margin-right: auto;
+                font-family: logo;
+                background-color: #ffde59;
+                color: #38b6ff;
+                text-align: center;
+            }
+        </style>
+        <script defer>
+            document.addEventListener('DOMContentLoaded', function() {
+                for (color of document.getElementById('pallete').children) {
+                    code = color.innerHTML
+                    color.setAttribute('style', `color:${code};background-color:${code};cursor:pointer;`)
+                    color.setAttribute('onclick', `window.navigator.clipboard.writeText('${code}')`)
+                }
+            })
+        </script>
+    </head>
+    <body>
+        <h1 class="title">Toca Games!</h1><hr>
+        <div id="pallete" style="text-align:center;">
+            <h1>#000000</h1>
+            <h1>#545454</h1>
+            <h1>#737373</h1>
+            <h1>#a6a6a6</h1>
+            <h1>#b4b4b4</h1>
+            <h1>#d9d9d9</h1>
+            <h1>#ff3131</h1>
+            <h1>#ff5757</h1>
+            <h1>#ff66c4</h1>
+            <h1>#e2a9f1</h1>
+            <h1>#cb6c36</h1>
+            <h1>#8c52ff</h1>
+            <h1>#5e17eb</h1>
+            <h1>#0097b2</h1>
+            <h1>#0cc0df</h1>
+            <h1>#5ce1e6</h1>
+            <h1>#38b6ff</h1>
+            <h1>#5170ff</h1>
+            <h1>#004aad</h1>
+            <h1>#1800ad</h1>
+            <h1>#00bf63</h1>
+            <h1>#7ed957</h1>
+            <h1>#c1ff72</h1>
+            <h1>#ffde59</h1>
+            <h1>#ffbd59</h1>
+            <h1>#ff914d</h1>
+            <h1>#ff751f</h1>
+            <h1>#895129</h1>
+        </div>
+    </body>
+</html>
